@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sakshi Birthday Special</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #ffafcc, #ffe5ec);
+      color: #333;
+      text-align: center;
+    }
+    .page {
+      display: none;
+      padding: 50px 20px;
+      min-height: 100vh;
+      box-sizing: border-box;
+      background: url('hearts-bg.png'); /* Add hearts bg */
+      background-size: cover;
+      background-position: center;
+    }
+    .active { display: block; }
+    h1, h2 { color: #d6336c; }
+    .btn {
+      background: #ff4d6d;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 25px;
+      margin-top: 20px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .btn:hover { background: #e0315d; }
+    .shayari {
+      font-size: 20px;
+      margin: 20px auto;
+      max-width: 700px;
+      line-height: 1.8;
+      color: #444;
+    }
+    .memories img {
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 15px;
+      margin: 10px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <!-- Page 1: Welcome -->
+  <div class="page active" id="page1">
+    <h1>Happy Birthday My Love ❤️ Sakshi</h1>
+    <div class="shayari">
+      "God bless you meri jaan,<br>
+      tu meri duniya ki sabse khoobsurat pehchaan.<br>
+      On your birthday, this is a prayer from Ankit,<br>
+      tu rahe hamesha khush, smile ho tere chehre pe har waqt jaise!"
+    </div>
+    <button class="btn" onclick="nextPage(2)">Next ➝</button>
+  </div>
+
+  <!-- Page 2: Memories -->
+  <div class="page" id="page2">
+    <h2>Our Lovely Memories 💕</h2>
+    <div class="memories">
+      <img src="WhatsApp Image 2025-10-02 at 15.43.37_9f9bb985.jpg" alt="Memory 1">
+      <img src="WhatsApp Image 2025-10-02 at 15.43.38_f3bf1692.jpg" alt="Memory 2">
+      <img src="WhatsApp Image 2025-10-02 at 15.43.38_0b0e7ed2.jpg" alt="Memory 3">
+      <img src="WhatsApp Image 2025-10-02 at 15.43.39_7834ada6.jpg" alt="Memory 4">
+    </div>
+    <div class="shayari">
+      "Har ek tasveer ek kahani kehti hai,<br>
+      hamare pyar ki daastaan dikhati hai.<br>
+      Ye moments humesha humare dil ke kareeb rahenge,<br>
+      Sakshi & Ankit forever, together rahenge."
+    </div>
+    <button class="btn" onclick="nextPage(3)">Next ➝</button>
+  </div>
+
+  <!-- Page 3: Pyar Bhari Shayari -->
+  <div class="page" id="page3">
+    <h2>My Love 💌</h2>
+    <div class="shayari">
+      "Teri muskaan meri jaan hai,<br>
+      Tera saath mera armaan hai.<br>
+      Tu jo saath hai to duniya apni hai suhani,<br>
+      Tere bina lage adhoori kahani."
+    </div>
+    <button class="btn" onclick="nextPage(4)">Next ➝</button>
+  </div>
+
+  <!-- Page 4: Sorry Note -->
+  <div class="page" id="page4">
+    <h2>Sorry My Love 😔</h2>
+    <div class="shayari">
+      "Sakshi, mujhe bura lag raha hai ki main is birthday pe tere paas nahi hoon...<br>
+      Lekin mera dil, mera pyaar hamesha tere paas hai.<br>
+      Tu meri duniya hai, aur main wada karta hoon agle saal tere birthday ko aur bhi special banaunga.<br>
+      Please accept my sorry with a big tight hug 🤗💖"
+    </div>
+    <button class="btn" onclick="nextPage(5)">Next ➝</button>
+  </div>
+
+  <!-- Page 5: Funny Shayari -->
+  <div class="page" id="page5">
+    <h2>Funny End 😂</h2>
+    <div class="shayari">
+      "Aaj ka din hai bada hi great,<br>
+      Gandhi ji ka birthday aur holiday straight. 🎉<br>
+      Ravan dahan bhi hai, jalegi lanka ki aag,<br>
+      Par asli dhamaka to Sakshi ka cake-cutting ka raag! 🎂🔥<br>
+      <br>
+      Ram ne maara Ravan ko ek teer se,<br>
+      Ankit ne maara dil pe pyaar ke gear se. 💘 <br>
+      Gandhi ji bole simple life high thoughts,<br>
+      Par Sakshi ka birthday pe party full shot! 🍕😂”
+    </div>
+    <h2>Happy Birthday Once Again My Love 🎂❤️</h2>
+    <button class="btn" onclick="alert('I Love You Sakshi! ❤️ Forever Yours, Ankit')">Surprise 🎁</button>
+  </div>
+
+  <script>
+    let current = 1;
+    function nextPage(n){
+      document.getElementById('page'+current).classList.remove('active');
+      document.getElementById('page'+n).classList.add('active');
+      current = n;
+    }
+  </script>
+</body>
+</html>
